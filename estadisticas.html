@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadísticas - E-comerce</title>
+    <link rel="stylesheet" href="estadisticas.css">
+
+    <!-- Librería Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Botón regresar -->
+    <div class="back-btn" onclick="x()">⟵
+        <script>
+            function x(){
+            window.location.href='menu.html';
+        }
+        </script>
+    </div>
+
+    <!-- Encabezado -->
+    <header>
+        <img src="Captura de pantalla 2025-11-24 230811.png" class="logo" alt="logo">
+        <h1>E-comerce</h1>
+        <h2>ESTADÍSTICAS</h2>
+    </header>
+
+    <!-- Gráfica -->
+    <div class="chart-box">
+        <canvas id="barChart"></canvas>
+    </div>
+
+    <script src="estadistica.js"></script>
+</body>
+</html>

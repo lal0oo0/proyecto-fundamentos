@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #05051A, #2A2DBF);
+    color: white;
+    text-align: center;
+}
+
+.back-btn {
+    font-size: 32px;
+    margin: 20px;
+    cursor: pointer;
+    user-select: none;
+}
+
+header .logo {
+    width: 110px;
+    margin-top: 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header h2 {
+    margin-top: 5px;
+    font-size: 22px;
+}
+
+.chart-box {
+    width: 55%;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 25px;
+    padding: 40px;
+    margin: 50px auto;
+}

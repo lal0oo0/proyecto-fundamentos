@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ventas.css">
+    <title>Ventas - E-commerce</title>
+</head>
+<body>
+
+    <div class="back-btn" onclick="op()">⟵
+        <script>
+            function op(){
+            window.location.href='menu.html';
+        }
+        </script>
+    </div>
+
+    <header>
+        <img src="Captura de pantalla 2025-11-24 230811.png" class="logo" alt="logo">
+        <h1>E-comerce</h1>
+        <h2>VENTAS</h2>
+    </header>
+
+    <div class="search-container">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Buscar producto...">
+        <span class="close-icon">✖</span>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>NOMBRE PRODUCTO</th>
+                    <th>CANTIDAD</th>
+                    <th>PRECIO UNITARIO</th>
+                    <th>PRECIO TOTAL</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <!-- Filas que podrás agregar dinámicamente después -->
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

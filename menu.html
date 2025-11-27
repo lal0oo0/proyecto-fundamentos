@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-commerce Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #0a0a23, #2d2dd1);
+      color: white;
+      text-align: center;
+    }
+    .header {
+      padding: 40px 0 10px 0;
+      font-size: 40px;
+      font-weight: bold;
+    }
+    .icon-grid {
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 50px;
+      justify-items: center;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .icon-btn {
+      width: 140px;
+      height: 140px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #ffb300;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .icon-btn:hover {
+      background-color: rgba(255, 179, 0, 0.2);
+      transform: scale(1.05);
+    }
+    .icon-btn img {
+      width: 60px;
+      margin-bottom: 10px;
+    }
+    .label {
+      margin-top: 5px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">E-commerce</div>
+
+  <div class="icon-grid">
+    <div class="icon-btn" onclick="op()" >
+      <img src="ventas (2).png" />
+      <div class="label">VENTAS</div>
+      <script>
+        function op(){
+            window.location.href='ventas.html';
+        }
+      </script>
+    </div>
+
+    <div class="icon-btn" onclick="f()">
+      <img src="listas-de-control.png" />
+      <div class="label">INVENTARIO</div>
+      <script>
+        function f(){
+            window.location.href='inventario.html';
+        }
+      </script>
+    </div>
+
+    <div class="icon-btn" onclick="n()">
+      <img src="distribucion.png" />
+      <div class="label">PROVEEDORES
+        <script>
+        function n(){
+            window.location.href='proveedores.html';
+        }
+      </script>
+      </div>
+    </div>
+
+    <div class="icon-btn" onclick="x()">
+      <img src="grafico-de-barras.png" />
+      <div class="label">ESTADÍSTICAS
+        <script>
+        function x(){
+            window.location.href='estadisticas.html';
+        }
+      </script>
+      </div>
+    </div>
+
+    <div class="icon-btn" onclick="y()">
+      <img src="nueva-cuenta.png" />
+      <div class="label">CLIENTES
+        <script>
+        function y(){
+            window.location.href='clientes.html';
+        }
+      </script>
+      </div>
+    </div>
+
+    <div class="icon-btn" onclick="alert('Configuración clicado')">
+      <img src="configuracion-de-preferencias-de-oficina-configuracion-de-rueda-dentada.png" />
+      <div class="label">CONFIGURACIÓN</div>
+    </div>
+  </div>
+
+</body>
+</html>

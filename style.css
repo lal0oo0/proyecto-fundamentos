@@ -1,0 +1,64 @@
+body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(#3129c7, #000018);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        background: linear-gradient(to right, #1b1400, #c28a00);
+        width: 420px;
+        padding: 40px 30px;
+        border-radius: 50px;
+        text-align: center;
+        box-shadow: 0 0 30px rgba(0,0,0,0.4);
+    }
+
+    /* Título */
+    .card h1 {
+        color: white;
+        font-size: 36px;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+
+    /* Icono simulado */
+    .icono-libro {
+        font-size: 60px;
+        color: gold;
+        margin-top: -10px;
+        margin-bottom: 15px;
+    }
+
+    /* Inputs */
+    .card input {
+        width: 90%;
+        padding: 15px;
+        margin: 12px 0;
+        border-radius: 25px;
+        border: 3px solid black;
+        outline: none;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    /* Botón */
+    .btn {
+        margin-top: 15px;
+        background: linear-gradient(#ebc600, #b59400);
+        border: none;
+        padding: 15px 50px;
+        border-radius: 40px;
+        font-size: 20px;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 0 0 10px rgba(0,0,0,0.6);
+    }
+
+    .btn:hover {
+        filter: brightness(1.1);
+    }

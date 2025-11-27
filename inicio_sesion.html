@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Login - E-commerce (Estilo)</title>
+
+<style>
+  :root{
+    --gold-1: #f0c200;
+    --gold-2: #b68000;
+    --card-width: 520px;
+    --card-radius: 48px;
+    --input-height: 54px;
+    --shadow-strong: 0 18px 30px rgba(0,0,0,0.55);
+    --shadow-soft: 0 8px 18px rgba(0,0,0,0.45);
+  }
+
+  /* Reset y base */
+  *{box-sizing: border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    /* Fondo: degradado oscuro a azul (similar a la imagen) */
+    background: linear-gradient(90deg, #000004 0%, #1a0230 30%, #1b2373 70%, #3a36c6 100%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+  }
+
+  /* Contenedor de la tarjeta */
+  .card{
+    width:var(--card-width);
+    max-width:94vw;
+    background: linear-gradient(90deg, rgba(0,0,0,0.85) 0%, rgba(35,22,1,0.95) 20%, rgba(194,133,12,0.95) 100%);
+    border-radius: var(--card-radius);
+    padding:42px 46px 56px 46px;
+    color:#fff;
+    position:relative;
+    box-shadow: var(--shadow-strong);
+    min-height:420px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+
+  /* Sutil borde interior negro (como en la imagen donde la tarjeta tiene sombra) */
+  .card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:inherit;
+    box-shadow: inset 18px 0 40px rgba(0,0,0,0.6);
+    pointer-events:none;
+  }
+
+  /* Icono / cabecera */
+  .brand{
+    text-align:center;
+    margin-top:-8px;
+    margin-bottom:6px;
+    z-index:2;
+  }
+  .logo{
+    display:block;
+    width:86px;
+    height:48px;
+    margin:0 auto 8px;
+    background: radial-gradient(circle at 35% 30%, rgba(255,215,0,0.95) 0%, rgba(200,130,10,0.95) 45%);
+    border-radius:6px 6px 14px 14px;
+    position:relative;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.4);
+  }
+  /* Simulación de libro con "páginas" */
+  .logo::before, .logo::after{
+    content:"";
+    position:absolute;
+    top:8px;
+    left:18px;
+    width:12px;
+    height:28px;
+    transform-origin:center;
+    background:linear-gradient(#fff7d3,#e1b300);
+    border-radius:2px;
+    box-shadow: 0 2px 3px rgba(0,0,0,0.25) inset;
+  }
+  .logo::after{
+    left:40px;
+    transform:rotateY(180deg);
+  }
+
+  h1.title{
+    margin:0;
+    font-size:36px;
+    font-weight:400;
+    letter-spacing:1px;
+    color:#fffdf8;
+    text-shadow: 0 2px 0 rgba(0,0,0,0.4);
+    z-index:2;
+  }
+
+  /* Formulario central */
+  form{
+    width:100%;
+    margin-top:22px;
+    z-index:2;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .field{
+    width:86%;
+    max-width:420px;
+    position:relative;
+    margin-bottom:18px;
+  }
+
+  /* Input estilo "píldora" con borde negro grueso y fondo blanco */
+  input[type="text"],
+  input[type="password"],
+  input[type="email"]{
+    width:100%;
+    height:var(--input-height);
+    border-radius:30px;
+    padding:14px 26px;
+    font-size:16px;
+    letter-spacing:1px;
+    border:4px solid #000;            /* borde negro grueso */
+    background: #ffffff;
+    outline:none;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+    text-transform:uppercase;
+    font-weight:600;
+    color:#111;
+  }
+
+  /* Línea dorada interior (simula el trazo dorado dentro del input en la imagen) */
+  .field .gold-line{
+    position:absolute;
+    left:34px;
+    right:34px;
+    bottom:12px;
+    height:4px;
+    background: linear-gradient(90deg, var(--gold-1), var(--gold-2));
+    border-radius:4px;
+    transform-origin:left center;
+    transition:transform .22s ease;
+    opacity:0.95;
+  }
+
+  /* Al enfocar el input, animar la línea (crece) */
+  input:focus + .gold-line{
+    transform:scaleX(1);
+  }
+
+  /* por defecto la línea empieza ligeramente reducida (estética) */
+  .gold-line{ transform:scaleX(0.92) }
+
+  /* Placeholder estilo */
+  input::placeholder{
+    color:#222;
+    opacity:0.9;
+    font-weight:700;
+    font-size:14px;
+  }
+
+  /* Botón */
+  .btn-wrap{
+    width:100%;
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+  }
+
+  button.btn{
+    cursor:pointer;
+    border:none;
+    padding:14px 48px;
+    border-radius:36px;
+    font-size:18px;
+    font-weight:700;
+    letter-spacing:1px;
+    color:#fff;
+    background: linear-gradient(180deg, var(--gold-1), var(--gold-2));
+    box-shadow: 0 8px 18px rgba(0,0,0,0.55), 0 2px 0 rgba(255,255,255,0.08) inset;
+    transition: transform .12s ease, filter .12s ease;
+  }
+  button.btn:active{ transform:translateY(2px) scale(.996) }
+  button.btn:hover{ filter:brightness(1.05) }
+
+  /* Ajustes responsivos */
+  @media (max-width:600px){
+    .card{ padding:30px 26px; border-radius:28px }
+    h1.title{ font-size:28px }
+    .logo{ width:72px; height:40px }
+    input[type="text"], input[type="password"]{ height:48px; padding:12px 20px; font-size:14px}
+    .field{ width:92% }
+  }
+
+  /* Oculto: vista previa de tu imagen de referencia (no visible en la UI) */
+  .reference{
+    display:none;
+  }
+</style>
+</head>
+<body>
+
+  <main>
+    <section class="card" role="main" aria-label="Formulario de inicio de sesión">
+      <div class="brand" aria-hidden="true">
+        <div class="icono-libro"><img src="Captura de pantalla 2025-11-24 230811.png" alt=""></div>
+        <h1 class="title">E-commerce</h1>
+      </div>
+
+      <form onsubmit="event.preventDefault(); alert('Simulación: iniciar sesión');" aria-label="Formulario">
+        <div class="field">
+          <input type="text" id="user" name="user" placeholder="NOMBRE DE USUARIO" autocomplete="username" />
+          <div class="gold-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="field">
+          <input type="password" id="pass" name="pass" placeholder="CONTRASEÑA" autocomplete="current-password" />
+          <div class="gold-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="btn-wrap">
+          <button class="btn" type="submit">INICIAR SESIÓN</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!--
+    Ruta local de la imagen que subiste (para referencia / uso directo si quieres mostrarla):
+    /mnt/data/Captura de pantalla 2025-11-24 234006.png
+
+    Si quieres que la imagen se muestre arriba del formulario (o de fondo), 
+    quita 'display:none' en .reference y coloca la etiqueta <img> donde desees.
+  -->
+  <img class="reference" src="/mnt/data/Captura de pantalla 2025-11-24 234006.png" alt="Referencia diseño"/>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Inventario Interactivo</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #090b2b, #1a23a7);
+        color: white;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 20px;
+        font-size: 38px;
+        font-weight: bold;
+    }
+
+    .logo {
+        font-size: 32px;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+
+    .btn {
+        background: linear-gradient(to right, #000, #c89300);
+        padding: 15px 30px;
+        border-radius: 20px;
+        margin: 15px auto;
+        width: 200px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: scale(1.05);
+        filter: brightness(1.1);
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .container {
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+    <div class="back-btn" onclick="op()">⤺
+        <script>
+            function op(){
+            window.location.href='inventario.html';
+        }
+        </script>
+    </div>
+
+    <div class="logo">E-commerce</div>
+    <h1>INVENTARIO</h1>
+
+    <!-- BOTONES PRINCIPALES -->
+    <div class="container" id="menu-principal">
+        <div class="btn" onclick="mostrarAnaquel()">ANAQUEL</div>
+        <div class="btn" onclick="mostrarKardex()">KÁRDEX</div>
+    </div>
+
+    <!-- SUBMENÚ ANAQUEL -->
+    <div class="container hidden" id="submenu-anaquel">
+        <div class="btn" onclick="mostrarCantidad('agregar')">AGREGAR</div>
+        <div class="btn" onclick="mostrarCantidad('ajustes')">AJUSTES</div>
+        <div class="btn" onclick="volver()">← VOLVER</div>
+    </div>
+
+    <!-- CANTIDAD -->
+    <div class="container hidden" id="cantidad-box">
+        <h2 id="titulo-cantidad">Cantidad</h2>
+        <div class="btn">CANTIDAD</div>
+        <div class="btn" onclick="volverAnaquel()">← VOLVER</div>
+    </div>
+
+    <!-- MENSAJE KÁRDEX -->
+    <div class="container hidden" id="kardex-box">
+        <h2>KÁRDEX</h2>
+        <p>Sección del Kardex aquí…</p>
+        <div class="btn" onclick="volver()">← VOLVER</div>
+    </div>
+
+<script>
+    function mostrarAnaquel() {
+        document.getElementById("menu-principal").classList.add("hidden");
+        document.getElementById("submenu-anaquel").classList.remove("hidden");
+    }
+
+    function mostrarKardex() {
+        document.getElementById("menu-principal").classList.add("hidden");
+        document.getElementById("kardex-box").classList.remove("hidden");
+    }
+
+    function mostrarCantidad(tipo) {
+        document.getElementById("submenu-anaquel").classList.add("hidden");
+        document.getElementById("cantidad-box").classList.remove("hidden");
+
+        document.getElementById("titulo-cantidad").innerText = "Cantidad - " + tipo.toUpperCase();
+    }
+
+    function volverAnaquel() {
+        document.getElementById("cantidad-box").classList.add("hidden");
+        document.getElementById("submenu-anaquel").classList.remove("hidden");
+    }
+
+    function volver() {
+        document.getElementById("submenu-anaquel").classList.add("hidden");
+        document.getElementById("kardex-box").classList.add("hidden");
+        document.getElementById("cantidad-box").classList.add("hidden");
+        document.getElementById("menu-principal").classList.remove("hidden");
+    }
+</script>
+
+</body>
+</html>

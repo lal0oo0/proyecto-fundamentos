@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Proveedores - E-commerce</title>
+<link rel="stylesheet" href="proveedores.css">
+</head>
+<body>
+
+<!-- Botón de regreso -->
+<div class="back-btn" onclick="n()">⟵
+    <script>
+        function n(){
+            window.location.href='menu.html';
+        }
+      </script>
+</div>
+
+<header>
+    <img src="Captura de pantalla 2025-11-24 230811.png" class="logo">
+    <h1>E-comerce</h1>
+    <h2>PROVEEDORES</h2>
+</header>
+
+<!-- Buscador -->
+<div class="search-box">
+    <input type="text" id="search" placeholder="Buscar proveedor...">
+    <span class="search-icon">🔍</span>
+    <span class="clear-icon" onclick="clearSearch()">✖</span>
+</div>
+
+<!-- Tabla de Proveedores -->
+<div class="table-container">
+    <table id="tablaProveedores">
+        <thead>
+            <tr>
+                <th>PRODUCTO</th>
+                <th>VENDEDOR</th>
+                <th>CÓDIGO DE REF</th>
+                <th>CANTIDAD</th>
+                <th>FECHA DE ENTREGA</th>
+                <th>PRECIO UNITARIO</th>
+                <th>TOTAL</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Aquí se insertan dinámicamente las filas -->
+        </tbody>
+    </table>
+</div>
+
+<script src="proveedores.js"></script>
+</body>
+</html>

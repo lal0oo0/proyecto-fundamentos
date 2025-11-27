@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Inventario - Anaqueles</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #0a0a23, #1e1e70, #2424ff);
+        color: white;
+        text-align: center;
+    }
+
+    .back-btn {
+        position: absolute;
+        top: 30px;
+        left: 40px;
+        font-size: 40px;
+        cursor: pointer;
+    }
+
+    .logo {
+        margin-top: 40px;
+        font-size: 40px;
+        font-weight: bold;
+    }
+    .logo span {
+        display: block;
+        font-size: 20px;
+        margin-top: -10px;
+    }
+
+    h1 {
+        margin-top: 20px;
+        font-size: 40px;
+        letter-spacing: 2px;
+    }
+
+    .container {
+        width: 80%;
+        margin: 60px auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        justify-content: center;
+    }
+
+    .btn-anaquel {
+        background: linear-gradient(to right, #0d0d0d, #c49100);
+        padding: 25px 0;
+        border-radius: 40px;
+        font-size: 22px;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        transition: 0.3s;
+    }
+
+    .btn-anaquel:hover {
+        transform: scale(1.06);
+        box-shadow: 0 6px 14px rgba(0,0,0,0.7);
+    }
+
+</style>
+</head>
+<body>
+    <div class="back-btn" onclick="op()">⤺
+        <script>
+            function op(){
+            window.location.href='menu.html';
+        }
+        </script>
+    </div>
+
+    <div class="logo">
+        📘 E-commerce
+        <span>Inventario</span>
+    </div>
+
+    <h1>INVENTARIO</h1>
+
+    <div class="container" onclick="f()">
+        <div class="btn-anaquel">ANAQUEL 1
+            <script>
+                function f(){
+                    window.location.href='anaquel_1.html'
+                }
+            </script>
+        </div>
+        <div class="btn-anaquel">ANAQUEL 2</div>
+        <div class="btn-anaquel">ANAQUEL 3</div>
+        <div class="btn-anaquel">ANAQUEL 4</div>
+        <div class="btn-anaquel">ANAQUEL 5</div>
+        <div class="btn-anaquel">ANAQUEL 6</div>
+    </div>
+</body>
+</html>

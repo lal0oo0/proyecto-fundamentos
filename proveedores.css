@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #05051A, #2A2DBF);
+    color: white;
+    text-align: center;
+}
+
+.back-btn {
+    font-size: 35px;
+    margin: 20px;
+    cursor: pointer;
+    width: max-content;
+}
+
+.logo {
+    width: 140px;
+    margin-top: 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 45px;
+}
+
+header h2 {
+    font-size: 28px;
+    margin-top: 5px;
+}
+
+.search-box {
+    margin: 35px auto;
+    width: 45%;
+    background: rgba(255,255,255,0.7);
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-box input {
+    width: 90%;
+    padding: 8px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+}
+
+.search-icon, .clear-icon {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Tabla grande */
+.table-container {
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    background: #d6d3d3;
+    border-radius: 30px;
+    padding: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    color: white;
+    background: #565656;
+    padding: 12px;
+    font-weight: bold;
+    border-bottom: 3px solid black;
+}
+
+tbody td {
+    color: black;
+    padding: 14px;
+    border-bottom: 2px solid #888;
+    text-align: center;
+    font-size: 16px;
+}
+
+tbody tr:hover {
+    background: rgba(0,0,0,0.1);
+    cursor: pointer;
+}

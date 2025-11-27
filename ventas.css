@@ -1,0 +1,90 @@
+/* Fondo estilo de tu imagen */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #05051A, #2A2DBF);
+    color: white;
+    text-align: center;
+}
+
+/* Botón de regresar */
+.back-btn {
+    font-size: 32px;
+    margin: 20px;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Logo y títulos */
+header .logo {
+    width: 110px;
+    margin-top: 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header h2 {
+    margin-top: 5px;
+    font-size: 22px;
+}
+
+/* Barra de búsqueda */
+.search-container {
+    margin: 30px auto;
+    width: 60%;
+    background: #d9d9d9;
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.search-container input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: none;
+    font-size: 18px;
+}
+
+.search-icon, .close-icon {
+    font-size: 20px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+/* Contenedor de tabla */
+.table-container {
+    background: #d9d9d9;
+    width: 75%;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: black;
+    font-weight: bold;
+}
+
+th {
+    border-right: 2px solid black;
+    padding: 10px;
+}
+
+th:last-child {
+    border-right: none;
+}
+
+td {
+    padding: 12px;
+    border-top: 1px solid #444;
+    text-align: center;
+}

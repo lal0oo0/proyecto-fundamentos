@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #05051A, #2A2DBF);
+    color: white;
+    text-align: center;
+}
+
+.back-btn {
+    font-size: 35px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+.logo {
+    width: 120px;
+    margin-top: 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header h2 {
+    margin-top: 5px;
+    font-size: 26px;
+}
+
+.search-box {
+    margin: 30px auto;
+    width: 45%;
+    background: rgba(255,255,255,0.7);
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-box input {
+    width: 90%;
+    padding: 8px;
+    border-radius: 8px;
+    outline: none;
+    border: none;
+    font-size: 16px;
+}
+
+.search-icon, .clear-icon {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.main-box {
+    width: 85%;
+    background: #d6d3d3;
+    margin: auto;
+    padding: 30px;
+    border-radius: 35px;
+    display: flex;
+}
+
+.left-panel {
+    width: 30%;
+}
+
+.left-panel h3 {
+    color: black;
+}
+
+#clientesLista {
+    margin-top: 15px;
+}
+
+.client-btn {
+    background: white;
+    border: 3px solid black;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.divider {
+    width: 3px;
+    background: black;
+    margin: 0 25px;
+}
+
+.right-panel {
+    width: 70%;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    background: transparent;
+    border: 3px solid black;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.data-box {
+    margin-top: 30px;
+}
+
+.input {
+    width: 70%;
+    margin: 10px auto;
+    display: block;
+    padding: 12px;
+    border-radius: 25px;
+    border: 3px solid black;
+    font-size: 16px;
+}
+
+.hidden {
+    display: none;
+}

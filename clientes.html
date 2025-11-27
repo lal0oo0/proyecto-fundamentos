@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Clientes - E-comerce</title>
+<link rel="stylesheet" href="clientes.css">
+</head>
+<body>
+
+<div class="back-btn" onclick="y()">⟵
+    <script>
+        function y(){
+            window.location.href='menu.html';
+        }
+      </script>
+</div>
+
+<header>
+    <img src="Captura de pantalla 2025-11-24 230811.png" class="logo">
+    <h1>E-comerce</h1>
+    <h2>CLIENTES</h2>
+</header>
+
+<div class="search-box">
+    <input type="text" id="search" placeholder="Buscar...">
+    <span class="search-icon">🔍</span>
+    <span class="clear-icon">✖</span>
+</div>
+
+<!-- CUADRO PRINCIPAL -->
+<div class="main-box">
+
+    <!-- LADO IZQUIERDO: LISTA DE CLIENTES -->
+    <div class="left-panel">
+        <h3>NOMBRE DEL CLIENTE</h3>
+        <div id="clientesLista"></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- LADO DERECHO: FORMULARIO Y BOTONES -->
+    <div class="right-panel">
+
+        <div class="buttons">
+            <button class="btn">AGREGAR</button>
+            <button class="btn">ELIMINAR</button>
+        </div>
+
+        <div id="dataBox" class="data-box hidden">
+            <input class="input" id="nombre" placeholder="NOMBRE">
+            <input class="input" id="apellidos" placeholder="APELLIDOS">
+            <input class="input" id="telefono" placeholder="NUMERO TELEFONICO">
+            <input class="input" id="correo" placeholder="CORREO ELECTRONICO">
+            <input class="input" id="dom1" placeholder="DOMICILIO 1">
+            <input class="input" id="dom2" placeholder="DOMICILIO 2">
+        </div>
+    </div>
+
+</div>
+
+<script src="cliente.js"></script>
+</body>
+</html>
